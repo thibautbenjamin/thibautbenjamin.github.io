@@ -1,0 +1,209 @@
+\documentclass{article}
+\usepackage[french]{babel}
+\usepackage{amsthm}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{tcolorbox}
+\usepackage{fancyhdr}
+\usepackage{listings}
+\usepackage{lstautogobble}
+\tcbuselibrary{listings}
+\begin{document}
+% \maketitle
+
+\pagestyle{fancy}
+\fancyhead{}
+\fancyhead[RO,RE]{\textbf{VnV}}
+\fancyhead[CO,CE]{\textbf{TD 2}}
+\fancyhead[LO,LE]{\textbf{Polytech Paris-Saclay, APP4}}
+\fancyfoot{}
+\fancyfoot[CE,CO]{\thepage}
+
+\colorlet{main-color}{black}
+\colorlet{back-color}{blue!02}
+\definecolor{string-color}{rgb}{0.3333, 0.5254, 0.345}
+\colorlet{key-color}{purple!50!black}
+\colorlet{comment-color}{gray!50!black}
+
+\lstset{
+    language=C++, % choose the language of the code
+    basicstyle=\fontfamily{pcr}\selectfont\color{main-color},
+    commentstyle=\itshape\color{comment-color},
+    keywordstyle=\color{key-color}\bfseries, % style for keywords
+    stringstyle = {\color{string-color}},
+    numbers=none, % where to put the line-numbers
+    numberstyle=\tiny, % the size of the fonts that are used for the line-numbers
+    backgroundcolor=\color{back-color},
+    showspaces=false, % show spaces adding particular underscores
+    showstringspaces=false, % underline spaces within strings
+    showtabs=false, % show tabs within strings adding particular underscores
+    frame=single, % adds a frame around the code
+    tabsize=2, % sets default tabsize to 2 spaces
+    % keywordstyle = [2]{\color{lime}},
+    % keywordstyle = [3]{\color{yellow}},
+    % keywordstyle = [4]{\color{teal}},
+    % otherkeywords = {;,<<,>>,++},
+    % morekeywords = [2]{;},
+    % morekeywords = [3]{<<, >>},
+    % morekeywords = [4]{++},
+}
+
+\noindent L'objectif de cette séance est d'apprendre à utiliser
+\lstinline|hypothesis| pour créer des cas de tests d'un programme
+\lstinline|python| à partir de ses spécifications. Les exercices sont basés sur
+l'utilisation des tests pour trouver des erreurs. \textbf{Laissez-vous guider
+  par les tests et ne cherchez pas à trouver les erreurs par vous même.}
+
+\noindent{\textbf{Archive à télécharger: } \url{http://thibautbenjamin.github.io/teaching/VnV26/TD1.pdf}}
+
+\section*{Extraction des derniers éléments d'une liste}
+\noindent
+On souhaite tester la fonction \lstinline|derniers| contenue dans le fichier
+\lstinline|ex1_src.py|, dont on spécifie qu'elle prend en entrée une liste et un
+entier \(n \geq 0\) et renvoie les \(n\) derniers éléments de la liste. Pour
+tester cette fonction, on va créer un fichier \lstinline|ex1|, dans lequel on
+importera le fichier \lstinline|ex1_src.py| et on utilisera les tests.
+\begin{enumerate}
+\item Proposer une propriété à tester pour vérifier l'implémentation de cette
+  fonction. On se concentrera juste sur le nombre d'éléments.
+\item Implémenter une série de tests permettant de vérifier ces propriétés.
+\item Analyser le résultat des tests et préciser les ambiguités dans la
+  spécification originalement donnée de la fonction.
+\item Améliorer la propriété proposée pour être conforme à la nouvelle
+  spécification.
+\item Corriger les tests pour correspondre aux nouvelles propriétés.
+\item Analyser le résultat des tests pour corriger la fonction
+  \lstinline|derniers| afin qu'elle soit conforme à sa spécification.
+\item Tester à nouveau pour vérifier que le problème initialement détecté a été
+  résolu.
+\end{enumerate}
+
+\section*{La fonction de miroir d'une liste}
+\noindent
+On souhaite tester la fonction \lstinline|miroir| contenue dans le fichier
+\lstinline|ex2_src.py|, dont on spécifie qu'elle prend en entrée une chaine de
+caractères et renvoie la liste miroir (c'est à dire la même liste avec les
+éléments dans l'ordre inverse). Pour tester cette fonction, on va créer un
+fichier \lstinline|ex2|, dans lequel on importera le fichier
+\lstinline|ex2_src.py| et on utilisera les tests.
+\begin{enumerate}
+\item Proposer des propriétés à tester, vérifiant que la fonction caclule
+  effectivement le miroir d'une liste.
+\item Implémenter les tests permettant de vérifier ces propriétés.
+\item Analyser le résultat des tests pour corriger la fonction
+  \lstinline|miroir|.
+\item Tester à nouveau pour vérifier que le problème initialement détecté a été
+  résolu.
+\end{enumerate}
+
+
+
+\section*{Vérification de palindrome}
+\noindent
+On souhaite tester la fonction \lstinline|palindrome| contenue dans le fichier
+\lstinline|ex3_src.py|, dont on spécifie qu'elle prend en entrée une chaine de
+caractères et renvoie \lstinline|true| si c'est un palindrome et
+\lstinline|false| sinon. Pour tester cette fonction, on va créer un fichier
+\lstinline|ex3|, dans lequel on importera le fichier \lstinline|ex3_src.py| et
+on utilisera les tests.
+\begin{enumerate}
+\item Proposer deux propriétés à tester, vérifiant respectivement que des
+  chaînes de caractères de longueur paire et impaires sont des palindromes.
+\item Implémenter les tests permettant de vérifier ces propriétés.
+\item Analyser le résultat des tests pour corriger la fonction
+  \lstinline|palindrome|.
+\item Tester à nouveau pour vérifier que le problème initialement détecté a été
+  résolu.
+\end{enumerate}
+
+\section*{Vérification d'encodage et de décodage}
+\noindent
+On souhaite tester les fonction \lstinline|encode| et \lstinline|decode|
+contenue dans le fichier \lstinline|ex4_src.py|, dont on spécifie qu'elles
+doivent encoder et décoder une chaîne de caractères en utf-8. Pour tester cette
+fonction, on va créer un fichier \lstinline|ex4|, dans lequel on importera le
+fichier \lstinline|ex4_src.py| et on utilisera les tests.
+\begin{enumerate}
+\item Proposer une propriété à tester pour vérifier les fonctions d'encodage et
+  de décodage.
+\item Implémenter les tests permettant de vérifier ces propriétés.
+\item Analyser le résultat des tests pour corriger les fonctions.
+\item Tester à nouveau pour vérifier que le problème initialement détecté a été
+  résolu.
+\end{enumerate}
+
+
+\section*{Vérification d'un parenthésage}
+\noindent
+On souhaite tester la fonction \lstinline|equilibre| contenue dans le fichier
+\lstinline|ex5_src.py|, servant à vérifier si les parenthèses oubrantes et
+fermantes dans la chaîne de caractère en entrée sont correctement équilibrées.
+Pour tester cette fonction, on va créer un fichier \lstinline|ex5|, dans lequel
+on importera le fichier \lstinline|ex5_src.py| et on utilisera les tests.
+\begin{enumerate}
+\item Proposer des propriété à tester pour la fonctions vérifiant les
+  parenthésages.
+\item Implémenter les tests permettant de vérifier ces propriétés.
+\item Analyser le résultat des tests pour corriger les fonctions.
+\item Tester à nouveau pour vérifier que le problème initialement détecté a été
+  résolu.
+\end{enumerate}
+
+
+
+\section*{Caclulateur de recu}
+\noindent
+L'objectif de cet exercice est d'étudier un programme gui génère des reçus,
+étant donné une liste de biens ayant chacun un prix, achetés dans une quantité
+donnée, une réduction éventuelle et un taux d'imposition. L'ensemble des
+fonctions que l'on cherche à étudier sont dans le fichier
+\lstinline|ex6_src.py|. La fonction qui calcule le reçu est la fonction
+\lstinline|recu|, elle prend en entrée:
+\begin{itemize}
+\item une liste de triplets constituée d'une chaine de caractère donnant le nom
+  du bien acheté, un entier contenant la quantité achetée, et une chaîne de
+  caractères indiquant le prix unitaire en euros avec une précision arbitraire.
+\item Un entier représentant un pourcentage de réduction
+\item Un entier représentation un pourcentage d'imposition
+\end{itemize}
+Tout au long de cet exercice, on supposera que la liste de triplets a déjà été
+vérifiée et assainie. Elle ne peut donc pas contenir un nombre négatif de bien
+achetés, ou un prix négatif. En revanche, on ne supposera pas que les entrées
+correspondant au pourcentage de réduction et au pourcentage d'imposition ont été
+assainies.
+
+Les fonctions intermédiaires pour calculer le résultat sont les suivantes:
+\begin{itemize}
+\item La fonction \lstinline|parse_prix| prend en entrée une chaîne de
+  caractères en euros et renvoie un entier correspondant au prix représenté par
+  cette chaine de caractères en centimes. Cette fonction doit faire un arrondi à
+  l'entier le plus proche.
+\item La fonction \lstinline|reduction| prend en entrée deux entiers, l'un
+  correspondant à un prix, et l'autre à un pourcentage de réduction. Elle
+  renvoie la reduction totale, c'est à dire la somme à déduire. Si le
+  pourcentage de réduction est au dessus de \(100\) elle doit le ramener à
+  \(100\), et s'il est en dessous de \(0\), elle doit le ramener à \(0\).
+\item La fonction \lstinline|taxe| prend en entrée deux entiers, l'un
+  correspondant à un prix et l'autre au pourcentage de taxe. Elle renvoie le
+  montant de la taxe, arrondi. Si le montant de la taxe est négatif, elle le
+  ramène à \(0\).
+\end{itemize}
+
+Proposer une série de tests permettant de vérifier l'ensemble de ces fonctions,
+et corriger les erreurs du code fourni vis-a-vis de sa spécification.
+
+
+
+
+
+
+\end{document}
+
+
+%%% Local Variables:
+%%% mode: LaTeX
+%%% TeX-master: t
+%%% End:
