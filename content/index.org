@@ -25,6 +25,21 @@ I am also interested in higher category theory and homotopy theory, as a way to 
 - Formal methods
 - Proof-assistants
 
+
+*** Students
+
+I am supervising or have supervised the following students:
+- *PhD Students*
+  + [[https://simoncorbard.fr][Simon Corbard]] (2026 -- , co-supervised with [[https://www.meven.ac/][Meven Lennon-Bertrand]] and [[https://www.samvangool.net/][Sam van Gool]])
+
+- *Masters Students*
+  + [[https://simoncorbard.fr][Simon Corbard]] (2026, master 2 internship, co-supervised with [[https://www.meven.ac/][Meven Lennon-Bertrand]])
+  + Alexis Pocquet (2026, master 1 internship)
+
+*** Collaborators
+I am currently working, or have worked with the following people (in no particular order):
+[[https://www.cl.cam.ac.uk/~jv258/][Jamie Vicary]], [[https://jmarkakis.github.io/][Ioannis Markakis]], [[https://sarti.me/][Chiara Sarti]], [[https://www.cst.cam.ac.uk/people/wgbo2][Wilfred Offord]], [[https://www.lix.polytechnique.fr/Labo/Samuel.Mimram//][Samuel Mimram]],[[https://ericfinster.github.io/][ Eric Finster]], [[https://julien-signoles.fr/index.en.html][Julien Signoles]],  [[https://www.meven.ac/][Meven Lennon-Bertrand]], [[https://kenji.maillard.blue/][Kenji Maillard]], [[https://arthur-adjedj.github.io/][Arthur Adjedj]], [[https://simoncorbard.fr][Simon Corbard]], [[https://ioc.ee/~amar/][Amar Hadzihasanovic]], [[https://nickx.hu/][Nick Hu]]
+
 ** Other Scientific Interests
 
 Beside my work as a computer scientist, I am interested in science in general as I like to feel my understanding of the world evolve. I also like science history, to witness how ideas grew to be at the point they currently are. I particularly value science communication and I admire the content creators that can give access to beautiful and important science results to non-specialist.
