@@ -11,7 +11,10 @@
     {
       devShells = forAllSystems (system:
         let
-          pkgs = nixpkgs.legacyPackages.${system};
+          pkgs = import nixpkgs {
+            inherit system;
+            config.allowUnfree = true;
+          };
         in
         {
           default = pkgs.mkShell {
@@ -22,6 +25,9 @@
             packages = [
               pkgs.cmake
               pkgs.frama-c
+              pkgs.frama-c-gui
+              pkgs.z3
+              pkgs.alt-ergo
               pkgs.gcc
               pkgs.gnumake
               pkgs.gmp
