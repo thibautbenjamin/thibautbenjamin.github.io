@@ -24,3 +24,10 @@ Tests, Vérification, Validation
 + [[http://thibautbenjamin.github.io/teaching/VnV26/TD3.pdf][TD 3]] - Exercices sur la vérification à l'exécution
 + [[http://thibautbenjamin.github.io/teaching/VnV26/TP3.pdf][TP 3]] - Vérification à l'exécution en partique avec e-acsl
 + [[http://thibautbenjamin.github.io/teaching/VnV26/TP3.zip][sources pour le TP 3]]
+
+
+** Seance 4
+
++ [[http://thibautbenjamin.github.io/teaching/VnV26/amphi4.pdf][Amphi 4]] - Vérification déductive
++ [[http://thibautbenjamin.github.io/teaching/VnV26/TP4.pdf][TP 4]] - Vérification déductive avec WP
++ [[http://thibautbenjamin.github.io/teaching/VnV26/TP4.zip][sources pour le TP 4]]
