@@ -31,3 +31,8 @@ Tests, Vérification, Validation
 + [[http://thibautbenjamin.github.io/teaching/VnV26/amphi4.pdf][Amphi 4]] - Vérification déductive
 + [[http://thibautbenjamin.github.io/teaching/VnV26/TP4.pdf][TP 4]] - Vérification déductive avec WP
 + [[http://thibautbenjamin.github.io/teaching/VnV26/TP4.zip][sources pour le TP 4]]
+
+
+** Seance 5
++ [[http://thibautbenjamin.github.io/teaching/VnV26/amphi5.pdf][Amphi 5]] - Logique de Hoare: principe sous-jacent à la vérification déductive
++ [[http://thibautbenjamin.github.io/teaching/VnV26/TD5.pdf][TD 5]] - Dérivations en logique de Hoare
