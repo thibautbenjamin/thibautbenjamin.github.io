@@ -7,8 +7,8 @@
 
 Voici une liste des cours que j'enseigne à Polytech Paris-Saclay
 
-+ [[https://thibautbenjamin.github.io/cours-polytech-peip2-algo/index/index.xml][Introduction à l'algorithmique et à la complexité]], PEIP2, 2025-2027
-+ [[https://thibautbenjamin.github.io/cours-polytech-peip2-algo/005T/index.xml][Cours d'option informatique]], PEIP2, 2025-2027
++ [[https://thibautbenjamin.github.io/cours-polytech-peip2-algo/index/][Introduction à l'algorithmique et à la complexité]], PEIP2, 2025-2027
++ [[https://thibautbenjamin.github.io/cours-polytech-peip2-algo/005T/][Cours d'option informatique]], PEIP2, 2025-2027
 + [[file:courses/VnV.org][Test, Vérification et validation]], APP4, 2026-2027
 
 ** Autres
